@@ -1,0 +1,22 @@
+{
+  "name": "AdmitBase",
+  "description": "Professional school admissions data, match scores, and applicant outcome comparisons for law, medical, dental, MBA, pharmacy, veterinary, and optometry programs.",
+  "website": "https://admitbase.com",
+  "url": "https://admitbase.com/api/mcp",
+  "transport": "streamable-http",
+  "protocolVersion": "2025-06-18",
+  "documentation": "https://admitbase.com/articles/admitbase-mcp-for-ai-assistants",
+  "installation": "https://admitbase.com/mcp",
+  "contact": "support@admitbase.com",
+  "auth": {
+    "type": "optional-bearer",
+    "description": "Three tools (search_schools, get_school_stats, calculate_match_score) work anonymously. Two tools (save_my_stats, compare_to_applicants) require an Authorization: Bearer amb_... header generated at https://admitbase.com/profile#api-keys."
+  },
+  "tools": [
+    { "name": "search_schools", "auth_required": false },
+    { "name": "get_school_stats", "auth_required": false },
+    { "name": "calculate_match_score", "auth_required": false },
+    { "name": "save_my_stats", "auth_required": true },
+    { "name": "compare_to_applicants", "auth_required": true }
+  ]
+}

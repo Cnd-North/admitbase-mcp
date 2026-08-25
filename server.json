@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.admitbase/admissions",
+  "title": "AdmitBase Admissions",
+  "description": "Admissions data & match scores for law, medical, dental, MBA, pharmacy, vet, optometry schools",
+  "websiteUrl": "https://admitbase.com",
+  "version": "2.1.0",
+  "repository": {
+    "url": "https://github.com/Cnd-North/admitbase-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://admitbase.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Bearer amb_... key (generate at https://admitbase.com/profile#api-keys) to unlock the personalised tools save_my_stats and compare_to_applicants. The three read-only tools work with no header.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
